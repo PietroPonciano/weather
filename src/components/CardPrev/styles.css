@@ -1,0 +1,9 @@
+.card-prev{
+    background-color: #005f99;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 24px;
+    padding: 10px;
+}
